@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Warhammer Index | Home</title>
-    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="Styles/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
@@ -15,7 +15,6 @@
     <header>
         <a id="logo_link" href="index.html">
             <img src="Images/Title.png">
-            <h2>WARHAMMER INDEX</h2>
         </a>
 
         <nav>
@@ -26,81 +25,47 @@
         </nav>
     </header>
 
-    <main>
-        <section id="hero">
-            <div id="hero-box">
-                <div id="hero-background"></div>
-            </div>
+    
+<main>
+    <section id="introduction">
+        <h1>WHAT IS WARHAMMER?</h1>
 
-            <section id="hero-message">
-                <h1>WARHAMMER 40,000</h1>
-                <h3>IN THE GRIM DARKNESS OF THE FAR FUTURE, THERE IS ONLY WAR.</h3>
-                <p>Discover the factions that fight for control of the galaxy.</p>
-                <a class="button" href="#factions">EXPLORE THE FACTIONS</a>
-            </section>
-        </section>
+        <h3>IN THE GRIM DARKNESS OF THE FAR FUTURE, THERE IS ONLY WAR.</h3>
 
-        <section id="introduction">
-            <h2>WELCOME TO THE WARHAMMER INDEX</h2>
+        <p>
+            Warhammer 40,000 is the world’s most popular tabletop miniature wargame, blending epic sci-fi storytelling with deep tactical strategy. Part creative hobby and part competitive board game, players collect, assemble, and paint detailed armies of miniature soldiers, monsters, and war machines before clashing across custom terrain using dice, rulers, and faction-specific rulebooks. Because choosing an army is a major investment—and keeping track of over two dozen factions in the current edition can be overwhelming—this site breaks down every playable faction by lore, playstyle, and difficulty, helping new players find their perfect army and giving veterans a fast way to scout the tabletop landscape. Every playable army falls into one of three overarching galactic powers: the Imperium of Man, the Forces of Chaos, or the Xenos, And here, You can learn about each galactic power. 
+        </p>
+    </section>
 
-            <p>
-                Set in the grim darkness of the 41st millennium—where there is only war—Warhammer 40,000 is the world's most popular tabletop miniature wargame, blending epic sci-fi storytelling with deep tactical strategy. Part creative hobby and part competitive board game, players collect, assemble, and paint detailed armies of miniature soldiers, monsters, and war machines before clashing across custom terrain using dice, rulers, and faction-specific rulebooks.
-            </p>
+    <section id="factions">
+        <h2>LEARN MORE:</h2>
 
-            <p>
-                Because choosing an army is a major investment—and keeping track of over two dozen factions in the current edition can be overwhelming—this site breaks down every playable faction by lore, playstyle, and difficulty, helping new players find their perfect army and giving veterans a fast way to scout the tabletop landscape.
-            </p>
+        <div class="faction-grid">
 
-            <p>
-                Every playable army falls into one of three overarching galactic powers: the Imperium of Man, the Forces of Chaos, or the Xenos. Here, you can learn about each galactic power.
-            </p>
-        </section>
+            <a class="faction-card" href="imperium.html">
+                <h2>THE IMPERIUM</h2>
+                <img src="Images/imperium.png" alt="The Imperium">
+            </a>
 
-        <section id="factions">
-            <h2>CHOOSE YOUR FACTION</h2>
+            <a class="faction-card" href="chaos.html">
+                <h2>THE FORCES OF CHAOS</h2>
+                <img src="Images/chaos.png" alt="The Forces of Chaos">
+            </a>
 
-            <div class="faction-grid">
-                
-                <section class="faction-card">
-                    <div class="faction-image imperium-image"></div>
-                    <h2>THE IMPERIUM</h2>
-                    <p>
-                        Humanity's vast empire fights an endless war for survival, relying on faith, military strength, and the God-Emperor.
-                    </p>
-                    <a class="button" href="imperium.html">EXPLORE IMPERIUM
-                        <img src="Images/imperium.png">
-                    </a>
-                </section>
+            <a class="faction-card" href="xenos.html">
+                <h2>THE XENOS</h2>
+                <img src="Images/ork.png" alt="The Xenos">
+            </a>
 
-                <section class="faction-card">
-                    <div class="faction-image chaos-image"></div>
-                    <h2>THE FORCES OF CHAOS</h2>
-                    <p>
-                        Corrupted warriors, daemons, and the followers of the Dark Gods seek to conquer and corrupt the galaxy.
-                    </p>
-                    <a class="button" href="chaos.html">EXPLORE CHAOS
-                        <img src="Images/chaos.webp">
-                    </a>
-                </section>
-
-                <section class="faction-card">
-                    <div class="faction-image xenos-image"></div>
-                    <h2>THE XENOS</h2>
-                    <p>
-                        Ancient empires, alien civilizations, and ravenous hive-minds fight for their own survival and dominance.
-                    </p>
-                    <a class="button" href="xenos.html">EXPLORE XENOS
-                        <img src="Images/ork.png">
-                    </a>
-                </section>
-
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <h3>WARHAMMER INDEX</h3>
-        <p>Explore the factions of the 41st Millennium.</p>
+        </div>
+    </section>
+</main>
+<footer>
+    <div class="footer-content">
+        <div class="footer-info">
+            <h3>WARHAMMER FACTIONS</h3>
+            <p>Explore the different factions of the 41st Millennium.</p>
+        </div>
 
         <div class="footer-links">
             <a href="index.html">Home</a>
@@ -108,9 +73,12 @@
             <a href="chaos.html">Chaos</a>
             <a href="xenos.html">Xenos</a>
         </div>
+    </div>
 
+    <div class="footer-bottom">
         <p>&copy; 2026 Warhammer Index</p>
-    </footer>
+    </div>
+</footer>
 
 </body>
 </html>
