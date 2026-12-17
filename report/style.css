@@ -1,0 +1,53 @@
+/* Basic page styling */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 30px;
+    color: #333;
+}
+
+/* Main content */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Page title */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+}
+
+/* Headings */
+h1 {
+    font-size: 2em;
+    color: #222;
+}
+
+h2 {
+    font-size: 1.5em;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 1.1em;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+/* Answers */
+p {
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
